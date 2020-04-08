@@ -1,1 +1,1 @@
-Welcome to web-client
+# Project structure
