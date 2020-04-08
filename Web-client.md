@@ -41,7 +41,7 @@ Usually referred to as just **components**, Presentational Components are dummy 
 
 ## Pages
 
-Location: [src/pages](https://github.com/reach4help/reach4help/tree/master/web-client/src/components)
+Location: [src/pages](https://github.com/reach4help/reach4help/tree/master/web-client/src/pages)
 
 Pages are responsible for defining and managing the available routes. 
 
@@ -51,6 +51,35 @@ These are some of the examples of responsibilities that pages might have:
 2. [AuthenticatedPage](https://github.com/reach4help/reach4help/blob/master/web-client/src/pages/AuthenticatedPage.tsx), is responsible for deciding whether or not to render routes that should **only be visible** when the user is authenticated.
 
 
+## Routes
 
+Location: [src/pages/routes](https://github.com/reach4help/reach4help/tree/master/web-client/src/pages/routes)
 
+A route represents **precisely one** URL location and should only be responsible for this location.
+
+**Main responsibilities:**
+1. Define the exact pathname;
+2. Define some of the page structure;
+3. Get state from navigation and pass it to children components.
+
+**Example:**
+
+`src/routes/RecoverPasswordRoute`
+
+   ```js
+      constants.js
+      ...
+      export default RecoverPasswordLocation = new Location ('/recover-password'); 
+   ```
+
+   ```jsx
+      RecoverPasswordRoute.js
+      ...
+      <>
+          <Header title="Landing Page"/>
+          <RecoverPasswordFormContainer isRecoverPassword token={location.state.token}/>
+          <Footer />
+      </> 
+   ```
+**Note:**
 
