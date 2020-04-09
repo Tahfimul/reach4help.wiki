@@ -48,7 +48,7 @@ Usually referred to as just **components**, Presentational Components are dummy 
   `
   ...
   <StyledContainer>
-    <Image src="someImage.jpg" />
+    <Image src={props.imageSrc} />
   </StyledContainer>
   
 ```
