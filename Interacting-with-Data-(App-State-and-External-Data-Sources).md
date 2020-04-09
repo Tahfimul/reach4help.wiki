@@ -16,6 +16,17 @@ We have also implemented Utilities that aid in the development process.
 ## Types
 We define `Types` as the name of the Action.
 Each Type would have a set of states associated with it.
+
+To create a `Type`, you must first import the `createActionTypeFactory` function which can be obtained from [src/store/utils/createActionTypeFactory](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/utils/createActionTypeFactory.ts)
+
+This function can be used to create a `Type Factory`.
+A Type Factory can be thought of as the collection/group under which `Types` are created. 
+To Create a `Type Factory`, call the imported `createActionTypeFactory` function and give the name of the `Type Factory` as the argument to the function.
+
+By default, the name of the Redux Module must be used for creating a `Type Factory` and all `Types` must be created from this `Type Factory`. However, In the situation where you are using several different services in an action and would like to have a separate collection of types for separate services, you could use separate `Type Factory` for each service as can be seen in [/src/ducks/auth/types.js](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/types.ts)
+
+The `createActionTypeFactory` function call returns an object with a method for each `Type` that is supported. 
+
 Currently, there are 2 types of `Types`. Each of these `Types` represents a variation of the approach taken to retrieve data
 ### Async Type
 These are the types in which an action is carried out with the expectation of getting a response only on the invocation of the action.
@@ -29,6 +40,8 @@ This `Type` has the following states
 * PENDING - When an action has been invoked but hasn't been fulfilled yet
 * COMPLETED - When an Action has been carried out and the response has been obtained for the Action
 * REJECTED - When an Action didn't succeed and failed with an error
+
+To create this `Type`, you must use the `asyncType` method of a `Type Factory` and pass the name of the `Type` as the argument.
 ### Observer Type
 These are the types in which an action is carried out with the expectation of getting more than one response at different time intervals.
 This can be thought of as the `Subscription` Model where the client subscribes for updates and receives updates whenever they are available from the server.
@@ -44,9 +57,14 @@ This `Type` has the following states
 * UPDATED - Whenever a response has been obtained from the service
 * ERROR - Whenever an error occurs during the subscription or processing of data obtained in response from a subscription
 
-An Example `Type` can be found at [/src/ducks/auth/types.js](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/types.ts)
+To create this `Type`, you must use the `observerType` method of a `Type Factory` and pass the name of the `Type` as the argument.
+
+An Example types file can be found at [/src/ducks/auth/types.js](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/types.ts)
+
 ## Actions
 We define Actions as the bundle of the various implementation of the action, the Type Group, and the payload that is to be given to the implementations whenever the action is to be carried out.
+We have defined Middlewares and utilities that will help in writing actions in a declarative format.
+
  
 The Actions should be created at [/src/ducks](https://github.com/reach4help/reach4help/tree/master/web-client/src/ducks)/<module_name>/actions.ts
 
