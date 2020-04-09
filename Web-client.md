@@ -19,6 +19,7 @@ They act as a bridge between the **redux store** and **presentational components
 * Declare CSS or any other presentational related aspect;
 * Have business logic (should be abstracted to managers as much as possible);
 
+
 ## Presentational Components
 
 Location: [src/components](https://github.com/reach4help/reach4help/tree/master/web-client/src/components)
@@ -36,6 +37,21 @@ Usually referred to as just **components**, Presentational Components are dummy 
 * Be broad (they should be as modular as possible);
 * Have logic that is not presentational (ex: Should **not** be the ones to process a form or to validate it)
 
+**Example**:
+
+```jsx
+  ProfilePhoto.tsx
+  ...
+  const StyledContainer = styled.div`
+    width: 100%;
+    height: 100%;      
+  `
+  ...
+  <StyledContainer>
+    <Image src="someImage.jpg" />
+  </StyledContainer>
+  
+```
 
 # Pages & Routes
 
@@ -75,7 +91,7 @@ A route represents **precisely one** URL location and should only be responsible
    ```
 
    ```jsx
-      RecoverPasswordRoute.js
+      RecoverPasswordRoute.tsx
       ...
       <>
           <Header title="Landing Page"/>
