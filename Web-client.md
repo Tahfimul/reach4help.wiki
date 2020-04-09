@@ -19,7 +19,20 @@ They act as a bridge between the **redux store** and **presentational components
 * Declare CSS or any other presentational related aspect;
 * Have business logic (should be abstracted to managers as much as possible);
 
+**Example**:
 
+```jsx
+  UserCreateFormContainer.tsx
+  ...
+  const handleSubmit = val => {
+    createUserAction(val); //dispatch redux actions
+  }
+  ...
+  <>
+    {/* handle logic for presentational components */}
+    <UserCreateFormComponent onSubmit={handleSubmit} /> 
+  </>
+```
 ## Presentational Components
 
 Location: [src/components](https://github.com/reach4help/reach4help/tree/master/web-client/src/components)
