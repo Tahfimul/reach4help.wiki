@@ -47,7 +47,7 @@ Usually referred to as just **components**, Presentational Components are dummy 
     height: 100%;      
   `
   ...
-  <StyledContainer>
+  <StyledContainer onClick={props.handleClick}>
     <Image src={props.imageSrc} />
   </StyledContainer>
   
