@@ -1,7 +1,7 @@
 # Redux
 We use Redux to maintain and manage our Application State.
 
-We follow the customized version of the `ducks` structure for redux. 
+We follow a customized version of the `ducks` structure for redux. 
 This means that rather than having a separate directory for all action creators and a separate directory for all reducers we divide the Application state into Modules and each Module will be created as a separate directory in [/src/ducks](https://github.com/reach4help/reach4help/tree/master/web-client/src/ducks)
 
 Our Redux Modules, implemented in the ducks structure is further broken up into 3 more parts:
@@ -65,7 +65,15 @@ An Example types file can be found at [/src/ducks/auth/types.js](https://github.
 We define Actions as the bundle of the various implementation of the action, the Type Group, and the payload that is to be given to the implementations whenever the action is to be carried out.
 We have defined Middlewares and utilities that will help in writing actions in a declarative format.
 
- 
 The Actions should be created at [/src/ducks](https://github.com/reach4help/reach4help/tree/master/web-client/src/ducks)/<module_name>/actions.ts
 
-You must only declare the Actions inside of these
+All actions related to a particular Redux Module must be placed in the actions.ts of that Redux Module.
+
+Actions can be created in a declarative form by dispatching an object.
+The operation/logic that is to be executed when an action is invoked shouldn't be created/written as a separate function. This function should be created in src/externalSources/<sourceName>/<reduxModule>.ts
+
+with the following properties:
+* type - The `Type` of the action that is to be carried out.
+* payload - Options and parameters/values that are to be passed to the logic that implements the action
+* asyncOperation - The function that is to be executed to get data for 
+* api - In case you are making an HTTP request, we have configured an axios client that will be exposed to the 
