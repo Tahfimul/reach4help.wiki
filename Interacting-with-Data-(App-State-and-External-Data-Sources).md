@@ -79,10 +79,14 @@ The `Type` of the action that is to be carried out.
 Options and parameters/values that are to be passed to the logic that implements the action
 ### asyncOperation
 The function that is to be executed to get data for any asynchronous operation such as fetching data from an endpoint or using firebase to query data from firestore.
+
+The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### api
 Function that is used to retrieve data from an API just as in asyncOperation but if you provide the function in API, the function would be provided with an instance of axios which is already configured with the base URL reach4help API (if any)
+The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### fallback
 An optional action that will be dispatched in case the function provided as the `api` attribute or the `asyncOperation` attribute fails/throws an error. (This must be an action that is defined in actions.js and not a function like `api` or `asyncOperation`
+The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### observer
 This can either be given a Function as the value or the boolean `false`.
 If the value of the attribute is given as a `Function` then it should be the function that is to be executed to subscribe to a service. The Logic for subscribing to the service and to receive updates from the service must be written in this function. The function must return a function that can be called later for unsubscribing from the service. The Function will be provided with 2 arguments 
@@ -96,6 +100,8 @@ The middleware is created in such a way that it will keep track of the number of
 
 TIP: When an action to subscribe to a service is to be called only through `useEffect` Hooks such as when the component initializes (which is most of the use cases), you can take advantage of the `useEffect` hook's feature of being able to clean up after an effect to `unsubscribe` from the service when the component is unmounting.
 In this case, the action for the subscription itself can return the function that can be invoked for dispatching the action for unsubscription. An example of this can be seen in `observeUserAction` action in [src/ducks/auth/actions.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/actions.ts) the function that is returned by this action acts as the action for unsubscription which is called whenever the component unmounts
+
+The middleware that enables this feature can be found at [store/middlewares/observerMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/observerMiddleware.ts)
 
 ## Reducer
 
