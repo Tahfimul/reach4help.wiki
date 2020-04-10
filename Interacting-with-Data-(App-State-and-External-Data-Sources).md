@@ -106,6 +106,13 @@ In this case, the action for the subscription itself can return the function tha
 The middleware that enables this feature can be found at [store/middlewares/observerMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/observerMiddleware.ts)
 
 ## Reducers
+Separate Reducers must be created for each `redux module`.
+Reducers for each Redux module must be created at src/ducks/<redux module name>/reducers.ts
+
+Once a reducer is created, it must be registered in the `rootReducer` which can be found at [src/ducks/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/index.ts)
+
+We have provided a helpful utility that can be used for creating reducers to fully leverage the existing tools.
+This utility can be found at [src/store/utils/createReducer.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/utils/createReducer.ts)
 
 # Firebase
 
