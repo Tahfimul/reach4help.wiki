@@ -148,7 +148,16 @@ One Time queries can be executed in the same way as any other HTTP request is ma
 
 Queries that listen to updates from Firestore can be implemented using the Observer Actions.
 
+[This the Guideline](https://github.com/reach4help/reach4help/wiki/Interacting-with-Data-(App-State-and-External-Data-Sources)#observer) on how to perform these operations.
 
 ## Firebase Auth
 Firebase Auth can be interacted with using the `Firebase Auth SDK` from Firebase.
 An instance of the Auth class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firebaseAuth`
+
+Currently we support Login and Sign up using `Facebook Sign-in` method and are implementing mobile number verification through `Phone Number` method of `Firebase Auth`.
+
+These have already been implemented and have been tested. 
+
+We support both authentication via pop-up and redirect.
+
+Persisting Users have also been taken care of
