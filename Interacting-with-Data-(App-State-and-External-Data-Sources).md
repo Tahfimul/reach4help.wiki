@@ -138,7 +138,17 @@ This file exports the configured `Firebase App` along with the instances of `Fir
 
 ## Firestore
 Firestore can be interacted with using the `Firestore SDK` from Firebase.
-An instance of the firestore class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firestore`
+An instance of the firestore class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firestore`.
+
+Firestore lets you perform one time queries on the firestore db and also lets you attach listeners to queries to listen for updates to data in the query.
+
+One Time queries can be executed in the same way as any other HTTP request is made, except that instead of using Axios or Fetch or XMLHttpRequest, you will be using the firestore SDK
+
+[This is the Guideline](https://github.com/reach4help/reach4help/wiki/Interacting-with-Data-(App-State-and-External-Data-Sources)#asyncoperation) on how to perform these operations.
+
+Queries that listen to updates from Firestore can be implemented using the Observer Actions.
+
+
 ## Firebase Auth
 Firebase Auth can be interacted with using the `Firebase Auth SDK` from Firebase.
 An instance of the Auth class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firebaseAuth`
