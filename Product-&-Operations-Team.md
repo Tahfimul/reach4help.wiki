@@ -1,14 +1,24 @@
-Reach4Help has a combined Product & Operations team that are responsible for all tasks that typically would fall under either team at other companies.
+Reach4Help has a combined Product & Operations team
+that are responsible for all tasks that typically would fall under either
+team at other companies.
 
 ## Responsibilities & Mission
 
 * Facilitate product and roadmap planning and scheduling
-* Manage the [issues, tasks and epics](https://github.com/reach4help/reach4help/issues) across the project.
-* Ensure that teams are working as efficiently as possible, and that blockers (e.g. dependant tasks, lacking team capacity) are resolved as quickly as possible.
+* Manage the
+  [issues, tasks and epics](https://github.com/reach4help/reach4help/issues)
+  across the project.
+* Ensure that teams are working as efficiently as possible, and that blockers
+  (e.g. dependant tasks, lacking team capacity)
+  are resolved as quickly as possible.
 * Enable good communication between teams, and with leadership
-* Ensure that teams aren't undergoing tasks or responsibilities that are unrelated to each team's mission and that can be offloaded to more appropriate (potentially new) teams
+* Ensure that teams aren't undergoing tasks or responsibilities
+  that are unrelated to each team's mission
+  and that can be offloaded to more appropriate (potentially new) teams
 * Manage publication and advertising of open volunteer positions
-* [Onboard newcomers](#onboarding) to the project, assigning them to the right teams (if they have capacity), or putting them on standby
+* [Onboard newcomers](#onboarding) to the project,
+  assigning them to the right teams (if they have capacity),
+  or putting them on standby
 * Work with marketing to ensure a unified product and organization vision
 
 ## Current Recurring Tasks
