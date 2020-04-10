@@ -115,14 +115,21 @@ We have provided a helpful utility that can be used for creating reducers to ful
 This utility can be found at [src/store/utils/createReducer.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/utils/createReducer.ts)
 
 The `createReducer` function accepts two arguments:
-### Object with Listeners for each Action Type
-The first argument that the `createReducer` accepts is an object with keys as the Action Types that the reducer must listen to for updating its state and values as functions that accept the current state and the action payload as arguments and modifies the state.
+### Object with Listeners for each Action Type State
+The first argument that the `createReducer` accepts is an object with 
+* keys as the `State` of each `Action Type` that the reducer must listen to for updating its state
+* values as functions that accept the current state and the action payload as arguments and modifies the state.
 
 The `createReducer` function creates Reducers with [ImmerJS](https://github.com/immerjs/immer) and so the functions don't need to return any value, they can directly modify the state.
 
 The function that is provided as the value to an action type should accept the Two Arguments:
 * state - the current state of the reducer
-* data - the returned value from the function executed when an action is dispatched or the updates received from service in case the action is subscribing to a service.
+* data - A wrapper around the returned value from the function executed when an action is dispatched or the updates received from service in case the action is subscribing to a service.
+the data argument would be an object with the attribute `payload`, which will be the data returned by the function.
+
+### initialState
+This is the values with which the reducer's state must be initialized to. This would be the state of the reducer, the very first time the reducer is initialized.
+
 # Firebase
 
 ## Firestore
