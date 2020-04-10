@@ -114,6 +114,8 @@ Once a reducer is created, it must be registered in the `rootReducer` which can 
 We have provided a helpful utility that can be used for creating reducers to fully leverage the existing tools.
 This utility can be found at [src/store/utils/createReducer.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/utils/createReducer.ts)
 
+An Example of how to use this utility can be seen at [src/ducks/auth/reducer.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/reducer.ts)
+
 The `createReducer` function accepts two arguments:
 ### Object with Listeners for each Action Type State
 The first argument that the `createReducer` accepts is an object with 
