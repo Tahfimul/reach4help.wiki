@@ -83,9 +83,11 @@ The function that is to be executed to get data for any asynchronous operation s
 The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### api
 Function that is used to retrieve data from an API just as in asyncOperation but if you provide the function in API, the function would be provided with an instance of axios which is already configured with the base URL reach4help API (if any)
+
 The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### fallback
 An optional action that will be dispatched in case the function provided as the `api` attribute or the `asyncOperation` attribute fails/throws an error. (This must be an action that is defined in actions.js and not a function like `api` or `asyncOperation`
+
 The middleware that enables this feature can be found at [src/store/middlewares/injectRequestMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/injectRequestMiddleware.ts)
 ### observer
 This can either be given a Function as the value or the boolean `false`.
@@ -103,7 +105,7 @@ In this case, the action for the subscription itself can return the function tha
 
 The middleware that enables this feature can be found at [store/middlewares/observerMiddleware.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/store/middlewares/observerMiddleware.ts)
 
-## Reducer
+## Reducers
 
 # Firebase
 
