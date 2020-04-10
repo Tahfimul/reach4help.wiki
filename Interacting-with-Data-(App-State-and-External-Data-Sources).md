@@ -73,7 +73,20 @@ Actions can be created in a declarative form by dispatching an object.
 The operation/logic that is to be executed when an action is invoked shouldn't be created/written as a separate function. This function should be created in src/externalSources/<sourceName>/<reduxModule>.ts
 
 with the following properties:
-* type - The `Type` of the action that is to be carried out.
-* payload - Options and parameters/values that are to be passed to the logic that implements the action
-* asyncOperation - The function that is to be executed to get data for 
-* api - In case you are making an HTTP request, we have configured an axios client that will be exposed to the 
+### type
+The `Type` of the action that is to be carried out.
+### payload
+Options and parameters/values that are to be passed to the logic that implements the action
+### asyncOperation
+The function that is to be executed to get data for any asynchronous operation such as fetching data from an endpoint or using firebase to query data from firestore.
+### api
+Function that is used to retrieve data from an API just as in asyncOperation but if you provide the function in API, the function would be provided with an instance of axios which is already configured with the base URL reach4help API (if any)
+### fallback
+An optional action that will be dispatched in case the function provided as the `api` attribute or the `asyncOperation` attribute fails/throws an error. (This must be an action that is defined in actions.js and not a function like `api` or `asyncOperation`
+### observer
+This can either be given a Function as the value or the boolean `false`.
+If the value of the attribute is given as the a Function then it should be the function that is to be executed to subscribe to a service. The Logic for subscribing to the service and to receive updates from the service must be written in this function. The function must return a function that can be called later for unsubscribing from the service. The Function will be provided with 2 arguments 
+* nextValue : type - Function. The `nextValue` is the function that must be called repeatedly every time the service returns new data as updates. The `nextValue` function must be called with the data from the updates every time an update is received
+* payload: type - type of the payload used in the action. The payload is the parameters and values passed from the action 
+If the value of the attribute is given as a boolean `false` then the middleware will unsubscribe from the service by calling the function for unsubscribing that was returned by the function at the time of subscription
+
