@@ -96,3 +96,11 @@ The middleware is created in such a way that it will keep track of the number of
 
 TIP: When an action to subscribe to a service is to be called only through `useEffect` Hooks such as when the component initializes (which is most of the use cases), you can take advantage of the `useEffect` hook's feature of being able to clean up after an effect to `unsubscribe` from the service when the component is unmounting.
 In this case, the action for the subscription itself can return the function that can be invoked for dispatching the action for unsubscription. An example of this can be seen in `observeUserAction` action in [src/ducks/auth/actions.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/ducks/auth/actions.ts) the function that is returned by this action acts as the action for unsubscription which is called whenever the component unmounts
+
+## Reducer
+
+# Firebase
+
+## Firestore
+
+## Firebase Auth
