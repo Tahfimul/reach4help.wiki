@@ -133,7 +133,12 @@ the data argument would be an object with the attribute `payload`, which will be
 This is the values with which the reducer's state must be initialized to. This would be the state of the reducer, the very first time the reducer is initialized.
 
 # Firebase
+Firebase is configured at [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts)
+This file exports the configured `Firebase App` along with the instances of `Firestore` and `Firebase Auth`
 
 ## Firestore
-
+Firestore can be interacted with using the `Firestore SDK` from Firebase.
+An instance of the firestore class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firestore`
 ## Firebase Auth
+Firebase Auth can be interacted with using the `Firebase Auth SDK` from Firebase.
+An instance of the Auth class can be obtained from  [src/firebase/index.ts](https://github.com/reach4help/reach4help/blob/master/web-client/src/firebase/index.ts) as `firebaseAuth`
