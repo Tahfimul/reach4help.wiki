@@ -9,8 +9,12 @@ team at other companies.
   [issues, tasks and epics](https://github.com/reach4help/reach4help/issues)
   across the project.
 * Ensure that teams are working as efficiently as possible, and that blockers
-  (e.g. dependant tasks, lacking team capacity)
   are resolved as quickly as possible.
+  Example blockers:
+  * Dependant tasks not completed (and not being worked on)
+  * Technical onboarding difficulties for team members
+  * More team capacity needed
+  * Not enough access permissions granted
 * Enable good communication between teams, and with leadership
 * Ensure that teams aren't undergoing tasks or responsibilities
   that are unrelated to each team's mission
@@ -25,7 +29,21 @@ team at other companies.
 
 ### Onboarding
 
-We're getting many people signing up to our public Slack 
+We're getting many people signing up to our public Slack,
+and filling in our onboarding form each day,
+so we need to:
+
+* triage these incomming people
+* assign them to an approproate team with capacity to take them on
+  * it's important that we don't just assign everyone to teams immediately as
+    there is a cost to onboarding people to teams and too much will slow down
+    overall progress, causing more harm than good.
+* If there is no team available to allocate someone to,
+  then it's okay to relay this to them and tell them to sit-tight.
+
+It's also important that we prioritize those with more time availability
+(ideally full-time, but there are much fewer of these) and
+experience.
 
 ### Daily MVP Stand-Up
 
@@ -53,3 +71,13 @@ and a link is posted to all relevant team channels automatically by Slack.
 Tasks that involve or need to be handled by the Product and Operations team
 have the `mgmt / ops / product` tag,
 and [can be viewed here](https://github.com/reach4help/reach4help/labels/mgmt%20%2F%20ops%20%2F%20product)
+
+## Resources
+
+* Most of our communication is vis Slack
+* Volunteer & team management and onboarding is done via
+  [AirTable](https://airtable.com/)
+* Task and Issue Management is done via
+  [GitHub Issues](https://github.com/reach4help/reach4help/issues) and
+  [ZenHub](https://app.zenhub.com/workspaces/reach4help-5e8dcbfb14ac087f410cbabb/roadmap).
+* [Google Drive Folder](https://drive.google.com/open?id=18o2raBoJqS45aSouSiYPpt_m95syUxOF)
