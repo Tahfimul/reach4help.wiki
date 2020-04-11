@@ -1,5 +1,5 @@
 * Team Spaces
   * [Product & Operations](Product-&-Operations-Team)
   * Front-End
-    * [Web client](Web-client)
+    * [Components & Pages](Components-&-Pages)
     * [Interacting with Data (App State and External Data Sources)](Interacting-with-Data-(App-State-and-External-Data-Sources))
