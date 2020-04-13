@@ -74,10 +74,11 @@ and [can be viewed here](https://github.com/reach4help/reach4help/labels/mgmt%20
 
 ## Resources
 
-* Most of our communication is vis Slack
+* Most of our communication is via Slack
 * Volunteer & team management and onboarding is done via
   [AirTable](https://airtable.com/)
 * Task and Issue Management is done via
   [GitHub Issues](https://github.com/reach4help/reach4help/issues) and
   [ZenHub](https://app.zenhub.com/workspaces/reach4help-5e8dcbfb14ac087f410cbabb/roadmap).
+  * You probably want to mostly use the [Product & Operations Project Board](https://bit.ly/r4h-project-po)
 * [Google Drive Folder](https://drive.google.com/open?id=18o2raBoJqS45aSouSiYPpt_m95syUxOF)
