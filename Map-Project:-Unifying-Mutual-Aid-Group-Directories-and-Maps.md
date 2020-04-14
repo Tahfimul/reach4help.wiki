@@ -1,0 +1,32 @@
+## Problem Statement
+
+There are many mutual-aid organizations popping-up all around the world to help people during COVID-19, and especially in the USA, where infrastructure is lacking and the country has [more cases and deaths](https://www.worldometers.info/coronavirus/) than any other country worldwide.
+
+Unfortunately, there is no centralized source of information or directory listing all of these groups and initiatives, even on a national level. Instead, there are dozens of lists, maps, documents and spreadsheets (the majority of which are again US-focused) that each list different subsets of this data. This is problematic because there is no single place that anyone can go to (volunteer, or person-in-need) to find out which groups are operating locally, and how to get involved or request help.
+
+If we play our cards right, we have an opportunity to help here and unify all these efforts, encouraging collaboration and coordination between mutual aid groups, and offer much greater visibility to those offering mutual aid.
+
+Additionally, this information is vital for us to roll-out the core product. We need to coordinate with local groups and volunteer organizations to on-board people to our product, so understanding what the global landscape looks like will allow us to pick organizations early on where we can have a big impact.
+
+## Information Use Cases
+
+There are a number of different types of geo-coded data-points we may want to include in our map / database to help solve this problem.
+
+### Self-Organized Groups
+
+### Hyper-Local Pods
+
+### Individual volunteers
+
+### Other Datapoints:
+
+* Companies / NGOs
+* Physical locations (e.g. shelters, supply depots etc...)
+
+## Strategy
+
+We won't be able to do this in one-fell-swoop. We instead need to go through each of the existing information directories one-by-one, implement enough functionality to support their existing use-cases, and then partner with them to transfer their data to our platform, and redirect people to our project.
+
+This requires us to start with as narrow a focus as possible, so that we can start transferring data as early as possible and reducing the confusion and data disjointedness as early as possible. We won't be able to support every type of data point from the get go, but we can expand over time, ensuring a good user experience for any of the users on our platform, be it organizations, organizers, or individuals.
+
+Later on, once we have support for organizations in the core platform, this map project can be integrated into the core platform, linking datapoints to organizations. But we should try and be an established platform for information before then.
