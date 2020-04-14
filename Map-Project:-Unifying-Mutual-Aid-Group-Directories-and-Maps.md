@@ -22,6 +22,10 @@ There are a number of different types of geo-coded data-points we may want to in
 * List: https://itsgoingdown.org/c19-mutual-aid/
 * Google Drive Folder: [State Directory of Mutual Aid Networks](https://drive.google.com/drive/u/0/folders/1tmWNKyhp2VvLSTUBzDHauUUeiAvyUttY)
 * Google Drive Folder: [INTERCOLLEGE MUTUAL AID NETWORK](https://drive.google.com/drive/u/0/folders/1hAXA9pgZ4AVQD0DHc_xVz5Cokc0lqis0?fbclid=IwAR1k0j2ER9Ozbv_vnF-LTYIMMGoahFKkFiui-YPIGJ4ATz6EqIzKBIGpQLA)
+* Map/CSV/Airtable: [NYC Mutual Aid Groups](https://mutualaid.nyc/groups/)
+* PDF, informative: [COVID-19 Resources for Youth and Students (Search for "Regional Mutual Aid")](https://advocatesforyouth.org/wp-content/uploads/2020/03/Collaborative-Compilation-of-COVID-19-Resources-for-Youth-and-Students.pdf)
+* Spreadsheet: [Covid 19 Mutual Aid Groups (UK, 4000+)](https://docs.google.com/spreadsheets/d/18P898HWbdR5ouW61sAxW_iBl3yiZlgJu0nSmepn6NwM/edit)
+* Spreadsheet: [Covid-19 Community Networks (Canada)](https://docs.google.com/document/d/1LsHkTBMS0YX_4F7OSAt55ppV0xICi50AXdF62vRw4W8/edit?fbclid=IwAR1vviyNThHuBYKfWe8Y2I1G0AOPJt-f8PzGUGDBZs65mNrqOIqvqU-9_Dg)
 
 ### Hyper-Local Pods
 
@@ -40,3 +44,7 @@ We won't be able to do this in one-fell-swoop. We instead need to go through eac
 This requires us to start with as narrow a focus as possible, so that we can start transferring data as early as possible and reducing the confusion and data disjointedness as early as possible. We won't be able to support every type of data point from the get go, but we can expand over time, ensuring a good user experience for any of the users on our platform, be it organizations, organizers, or individuals.
 
 Later on, once we have support for organizations in the core platform, this map project can be integrated into the core platform, linking datapoints to organizations. But we should try and be an established platform for information before then.
+
+## Comparisons to other directories / lists, missing features / functionality
+
+TODO
