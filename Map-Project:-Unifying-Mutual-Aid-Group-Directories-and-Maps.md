@@ -31,10 +31,12 @@ There are a number of different types of geo-coded data-points we may want to in
 
 **Existing Directories:**
 
-* [MAMAS (Boston)](https://www.google.com/maps/d/u/0/viewer?mid=1502kJVz29cyu9qB_uLTLvujt0VET_Gc3&ll=42.39953255831901%2C-71.09423030268226&z=14) ([Instructions](https://docs.google.com/document/d/1qv54kkGwJVe3YawxcGc9XaTNRtGIIO3MtfldC8V4HWo/edit)
+* [MAMAS (Boston)](https://www.google.com/maps/d/u/0/viewer?mid=1502kJVz29cyu9qB_uLTLvujt0VET_Gc3&ll=42.39953255831901%2C-71.09423030268226&z=14) ([Instructions])(https://docs.google.com/document/d/1qv54kkGwJVe3YawxcGc9XaTNRtGIIO3MtfldC8V4HWo/edit)
 * [Seattle Musual Aid: Neighborhood Pods](https://www.actionnetwork.org/event_campaigns/seattle-mutual-aid-neighborhood-pods)
 
 ### Individual volunteers
+
+* [Volunteer Atlas](https://www.volunteeratlas.com/)
 
 ### Other Datapoints:
 
