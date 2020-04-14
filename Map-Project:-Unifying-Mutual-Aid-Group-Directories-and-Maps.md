@@ -14,6 +14,15 @@ There are a number of different types of geo-coded data-points we may want to in
 
 ### Self-Organized Groups
 
+**Existing Directories:**
+
+* Google Doc: [Collective Care Is Our Best Weapon against COVID-19](https://docs.google.com/document/d/1uP49OQGhosfBN4BOYQvyy_Mu3mpCSOYzip13LksC-S8/edit)
+* Spreadsheet: [Database of Localized Resources During COVID 19 Outbreak](https://docs.google.com/spreadsheets/d/1HEdNpLB5p-sieHVK-CtS8_N7SIUhlMpY6q1e8Je0ToY/edit)
+* Map: https://www.mutualaidhub.org/ (data licensed under  Public Domain Dedication and License v1.0)
+* List: https://itsgoingdown.org/c19-mutual-aid/
+* Google Drive Folder: [State Directory of Mutual Aid Networks](https://drive.google.com/drive/u/0/folders/1tmWNKyhp2VvLSTUBzDHauUUeiAvyUttY)
+* Google Drive Folder: [INTERCOLLEGE MUTUAL AID NETWORK](https://drive.google.com/drive/u/0/folders/1hAXA9pgZ4AVQD0DHc_xVz5Cokc0lqis0?fbclid=IwAR1k0j2ER9Ozbv_vnF-LTYIMMGoahFKkFiui-YPIGJ4ATz6EqIzKBIGpQLA)
+
 ### Hyper-Local Pods
 
 ### Individual volunteers
@@ -22,6 +31,7 @@ There are a number of different types of geo-coded data-points we may want to in
 
 * Companies / NGOs
 * Physical locations (e.g. shelters, supply depots etc...)
+* Fundraising Projects
 
 ## Strategy
 
