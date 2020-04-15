@@ -14,6 +14,8 @@ There are a number of different types of geo-coded data-points we may want to in
 
 ### Self-Organized Groups
 
+These are the main data-points that we're interested in collecting, that have numerous disjoint directories / databases scattered around the web.
+
 **Existing Directories:**
 
 * Google Doc: [Collective Care Is Our Best Weapon against COVID-19](https://docs.google.com/document/d/1uP49OQGhosfBN4BOYQvyy_Mu3mpCSOYzip13LksC-S8/edit)
@@ -29,12 +31,23 @@ There are a number of different types of geo-coded data-points we may want to in
 
 ### Hyper-Local Pods
 
+Pods are a collection of people (around 5-30) that can mutually contact one-another to ask for and provide aid and support. A pod usually spans an extremely small area, such as a part of a street, or a collection of small streets.
+
+There are a couple of mutual-aid organizations that are organizing into pods, including a few in the boston area. They have a process for creating a Google MyMap of their pods using information submitted to them by people in their area.
+[The process](https://docs.google.com/document/d/1qv54kkGwJVe3YawxcGc9XaTNRtGIIO3MtfldC8V4HWo/edit) seems to be quite difficult and time-consuming, and not all mutual-aid groups that are organizing into pods may have the capacity to be able to follow this process. Providing a system for mutual-aid groups to easily plot their pods and provide a map to their residents could be extremely valuable. Particularly if the information could be mostly crowd-sourced by the "point-people" for pods.
+
 **Existing Directories:**
 
 * [MAMAS (Boston)](https://www.google.com/maps/d/u/0/viewer?mid=1502kJVz29cyu9qB_uLTLvujt0VET_Gc3&ll=42.39953255831901%2C-71.09423030268226&z=14) ([Instructions])(https://docs.google.com/document/d/1qv54kkGwJVe3YawxcGc9XaTNRtGIIO3MtfldC8V4HWo/edit)
 * [Seattle Musual Aid: Neighborhood Pods](https://www.actionnetwork.org/event_campaigns/seattle-mutual-aid-neighborhood-pods)
 
 ### Individual volunteers
+
+There are fewer public directories of geo-coded volunteers willing to help compared to directories of mutual aid groups, however this information is proving useful to some geographical areas. For example the community behind VolunteerAtlas, and a number of people that have reached out directly to ask if we plan to put individuals on our Map.
+
+In rural areas, or places with lower population density, where mutual aid groups are less likely to form, this type of information could be very useful. Allowing individuals to list their contact information for people in need to reach out themselves.
+
+**Existing Directories:**
 
 * [Volunteer Atlas](https://www.volunteeratlas.com/)
 
