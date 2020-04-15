@@ -143,6 +143,19 @@ In addition to the data we're currently collecting, this map also has details on
 * Languages Supported
 * Leadership (e.g. Youth, Black/indigenous/people of color)
 
-## Product Plan / Roadmap
+## [DRAFT] Map v0.2 Product Plan / Roadmap
 
-TODO
+* Create a bare-bones database for mutual-aid organizations that allows:
+  * importing incomplete / partial data (e.g. from tables / spreadsheets above)
+  * Crowd-sourcing:
+    * New entries
+    * Updates / Edits
+    * Deduplication (hiding duplicate entities)
+    * Enhancing information
+      * Transforming place names -> lat,long,rad
+      * replacing lat,long,rad with polygon info (from OpenStreetMap)
+  * Allow for viewing the data in a list format
+  * Allow for searching the data (algolia?)
+* Update Map to:
+  * display information from this database
+  * display polygons for servica areas
