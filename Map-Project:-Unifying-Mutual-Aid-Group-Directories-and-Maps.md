@@ -55,7 +55,7 @@ In rural areas, or places with lower population density, where mutual aid groups
 ### Other Datapoints:
 
 * **Companies / NGOs:**
-  A number of companies and other formal organizations are providing various forms of aid, such as trash collection, or food. While these aren't mutual aid groups, this sort of information is extremely valuble and should be plotted on the map.
+  A number of companies and other formal organizations are providing various forms of aid, such as trash collection, or food, or providing specific types of support for vulnerable people such as those with disabilities, or who are at risk of domestic abuse etc... While these aren't mutual aid groups, this sort of information is extremely valuble and should be plotted on the map.
 * **Physical locations (e.g. shelters, supply depots etc...)**
   (Potentially the same category as above), there are a number of physical locations that may be important to map out that are provide things that people need, such as PPE or shelters. One way to think of this could potentially be as a sub-property of the above entity.
 * **Fundraising Projects:**
