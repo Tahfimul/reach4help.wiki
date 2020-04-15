@@ -33,10 +33,10 @@ We're getting many people signing up to our public Slack,
 and filling in our onboarding form each day,
 so we need to:
 
-* triage these incomming people
-* assign them to an approproate team with capacity to take them on
+* triage these incoming people
+* assign them to an appropriate team with capacity to take them on
   * it's important that we don't just assign everyone to teams immediately as
-    there is a cost to onboarding people to teams and too much will slow down
+    there is a cost to on-boarding people to teams and too much will slow down
     overall progress, causing more harm than good.
 * If there is no team available to allocate someone to,
   then it's okay to relay this to them and tell them to sit-tight.
@@ -44,6 +44,20 @@ so we need to:
 It's also important that we prioritize those with more time availability
 (ideally full-time, but there are much fewer of these) and
 experience.
+
+#### Triaging Incoming People
+
+There's some amount of information on our volunteer intake form that needs to be translated into actionable data in Airtable, namely the columns `Onboarding: Timezone` -> `Timezone` and `Onboarding: Free hours` -> `Availability`. Once this is done, we will be able to sort people by their available hours per week. If we find people with considerable availability (e.g. full-time), we should prioritize them when assigning them to teams or tasks (see next section).
+
+To do this, use the "Onboarding" view of the "People" table in Airtable, which has been optimized for this purpose.
+
+#### Assigning people tasks / teams
+
+We have lots of interested people willing to help at the moment, but given that we only have a limited amount of tasks and team capacity available, we unfortunately can't on-board every person that is willing to help.
+
+We could potentially provide more crowd-source-like tasks for volunteers to sink their teeth into until we're able to on-board them, however right now we don't have such tasks. (Sam: though this may change depending on what happens with the [Map project](https://github.com/reach4help/reach4help/wiki/Map-Project:-Unifying-Mutual-Aid-Group-Directories-and-Maps).
+
+So we need to be tactical, and prioritize those that can provide the most benefit to the project. Namely, those with the most time availability, and most experience. When we see such people, we should check with the leads of the teams where they'd be the best match to see if they can use the extra capacity.
 
 ### Daily MVP Stand-Up
 
