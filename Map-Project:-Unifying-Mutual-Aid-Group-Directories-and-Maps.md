@@ -15,7 +15,7 @@ There are a number of different types of geo-coded data-points we may want to in
 ### Self-Organized Groups
 
 These are the main data-points that we're interested in collecting, that have numerous disjoint directories / databases scattered around the web.
-
+https://github.com/reach4help/reach4help/wiki/https://github.com/reach4help/reach4help/wiki/https://github.com/reach4help/reach4help/wiki/Map-Project:-Unifying-Mutual-Aid-Group-Directories-and-MapsMap-Project:-Unifying-Mutual-Aid-Group-Directories-and-MapsMap-Project:-Unifying-Mutual-Aid-Group-Directories-and-Maps
 **Existing Directories:**
 
 * Google Doc: [Collective Care Is Our Best Weapon against COVID-19](https://docs.google.com/document/d/1uP49OQGhosfBN4BOYQvyy_Mu3mpCSOYzip13LksC-S8/edit)
@@ -68,6 +68,27 @@ This requires us to start with as narrow a focus as possible, so that we can sta
 
 Later on, once we have support for organizations in the core platform, this map project can be integrated into the core platform, linking datapoints to organizations. But we should try and be an established platform for information before then.
 
+### Crowd Sourcing
+
+A lot of the data that's currently available needs a lot of cleaning / cleansing to make it usable for us, including:
+
+* Converting text locations to geographic info (lat,long,radius)
+* Categorizing contact information
+* Removing duplicates
+
+And further improvements to the data can be made, including:
+
+* Getting more accurate service boundaries, either:
+  * OpenStreetMap boundary information
+  * Drawing service area polygons
+* Adding more detailed descriptions for groups / services
+
+Doing this ourselves is infeasible, projects and groups are changing faster than we'd be able to keep up, instead we **MUST** make it possible for us to crowd-source this information, allowing either other volunteers, or the organizations / entities themselves to edit this information.
+
 ## Comparisons to other directories / lists, missing features / functionality
+
+TODO
+
+## Product Plan / Roadmap
 
 TODO
