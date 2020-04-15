@@ -27,7 +27,8 @@ https://github.com/reach4help/reach4help/wiki/https://github.com/reach4help/reac
 * Map/CSV/Airtable: [NYC Mutual Aid Groups](https://mutualaid.nyc/groups/)
 * PDF, informative: [COVID-19 Resources for Youth and Students (Search for "Regional Mutual Aid")](https://advocatesforyouth.org/wp-content/uploads/2020/03/Collaborative-Compilation-of-COVID-19-Resources-for-Youth-and-Students.pdf)
 * Spreadsheet: [Covid 19 Mutual Aid Groups (UK, 4000+)](https://docs.google.com/spreadsheets/d/18P898HWbdR5ouW61sAxW_iBl3yiZlgJu0nSmepn6NwM/edit)
-* Spreadsheet: [Covid-19 Community Networks (Canada)](https://docs.google.com/document/d/1LsHkTBMS0YX_4F7OSAt55ppV0xICi50AXdF62vRw4W8/edit?fbclid=IwAR1vviyNThHuBYKfWe8Y2I1G0AOPJt-f8PzGUGDBZs65mNrqOIqvqU-9_Dg)
+* Map: [Covid-19 ​Mutual Aid UK](https://covidmutualaid.org/) (source code: https://github.com/Covid-Mutual-Aid/groups-map) ([map](https://covidmutualaid.cc/))
+* List: [Covid-19 Community Networks (Canada)](https://docs.google.com/document/d/1LsHkTBMS0YX_4F7OSAt55ppV0xICi50AXdF62vRw4W8/edit?fbclid=IwAR1vviyNThHuBYKfWe8Y2I1G0AOPJt-f8PzGUGDBZs65mNrqOIqvqU-9_Dg)
 
 ### Hyper-Local Pods
 
@@ -87,7 +88,60 @@ Doing this ourselves is infeasible, projects and groups are changing faster than
 
 ## Comparisons to other directories / lists, missing features / functionality
 
-TODO
+### Simple Lists / Spreadsheets
+
+* Google Doc: [Collective Care Is Our Best Weapon against COVID-19](https://docs.google.com/document/d/1uP49OQGhosfBN4BOYQvyy_Mu3mpCSOYzip13LksC-S8/edit)
+* Spreadsheet: [Database of Localized Resources During COVID 19 Outbreak](https://docs.google.com/spreadsheets/d/1HEdNpLB5p-sieHVK-CtS8_N7SIUhlMpY6q1e8Je0ToY/edit)
+* List: https://itsgoingdown.org/c19-mutual-aid/
+* Spreadsheet: [Covid 19 Mutual Aid Groups (UK, 4000+)](https://docs.google.com/spreadsheets/d/18P898HWbdR5ouW61sAxW_iBl3yiZlgJu0nSmepn6NwM/edit)
+* List: [Covid-19 Community Networks (Canada)](https://docs.google.com/document/d/1LsHkTBMS0YX_4F7OSAt55ppV0xICi50AXdF62vRw4W8/edit?fbclid=IwAR1vviyNThHuBYKfWe8Y2I1G0AOPJt-f8PzGUGDBZs65mNrqOIqvqU-9_Dg)
+
+To transform this information to make it usable in our current project would require accurately geocoding all the datapoints. However this is not an easily automatable task as many of the locations are at different granularities, e.g. street vs town vs county/state vs country... and there is more that needs to be encoded than a simple lat / long, as the service area / radius is important, especially for the larger projects.
+
+A better way to deal with this could perhaps be to allow for datapoints without geolocation, then allowing for these points to be updated later on. (and crowdsourcing this information).
+
+In addition, some people may prefer to see a list view of mutual aid groups, or be able to search the database, and we can display these entries there even if we don't have geolocations yet.
+
+### [Mutual Aid Hub](https://www.mutualaidhub.org/)
+
+This has a map & list with datapoints with this info:
+
+* State + City
+* Languages
+* Links for `Offer Support`, `Community`, `General` and `Request Support` (no other contact information)
+
+The map doesn't include service radii (or any other service radius information), additionally it doesn't allow for any contact information other than a URL. It also doesn't allow for arbitrary lat/long, or for county or state service areas.
+
+Transforming this data to make it usable in our app as it currently stands would require us to add service radii manually, unless we allow for datapoints without this information, or for just lists (as above).
+
+### Google Drive Folders
+
+* Google Drive Folder: [State Directory of Mutual Aid Networks](https://drive.google.com/drive/u/0/folders/1tmWNKyhp2VvLSTUBzDHauUUeiAvyUttY)
+* Google Drive Folder: [INTERCOLLEGE MUTUAL AID NETWORK](https://drive.google.com/drive/u/0/folders/1hAXA9pgZ4AVQD0DHc_xVz5Cokc0lqis0?
+
+These will simply require a lot of work to transform the information into usable information in our project.
+
+### Map: [Mutual Aid UK Groups](https://covidmutualaid.cc/)
+
+This project is embedded in the [Covid-19 ​Mutual Aid UK](https://covidmutualaid.org/) website.
+
+Similar to ours, except missing radius-information. We should see if we can combine efforts with this project as it's open source and we're relatively compatible at the moment. The project owner [Julian @tapjay](https://github.com/tapjay) seems to be quite overwhelmed with data-management at this point ([see this form](https://airtable.com/shrHitFm25IJ2bo10)), so we can probably help out with that!
+
+### Map: [NYC Mutual Aid Groups](https://mutualaid.nyc/groups/)
+
+This project has a very detailed breakdown of different mutual aid groups, and which areas they cover, down to the neighborhood, not just the borough or region.
+
+It will take the most effort to be feature-complete with this project, and to be honest I (Sam) think we should aspire to be able to provide this level of detail and granularity to any region in our map. When planning data structures going forward, we should think about this.
+
+They're using AirTable for registering new groups and tracking data.
+
+In addition to the data we're currently collecting, this map also has details on:
+
+* Group Structure
+* Community Focus (e.g. Seniors & elders, Healthcare workers , People with disabilities and chronic illnesses/immuno-compromised)
+* Issue Focus (e.g. "TGNCIQ Justice, Immigration, Education, Health, Environment, Housing, Criminal Justice, Labor/Workplace")
+* Languages Supported
+* Leadership (e.g. Youth, Black/indigenous/people of color)
 
 ## Product Plan / Roadmap
 
