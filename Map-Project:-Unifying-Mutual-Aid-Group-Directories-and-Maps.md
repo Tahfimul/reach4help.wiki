@@ -29,6 +29,7 @@ https://github.com/reach4help/reach4help/wiki/https://github.com/reach4help/reac
 * Spreadsheet: [Covid 19 Mutual Aid Groups (UK, 4000+)](https://docs.google.com/spreadsheets/d/18P898HWbdR5ouW61sAxW_iBl3yiZlgJu0nSmepn6NwM/edit)
 * Map: [Covid-19 ​Mutual Aid UK](https://covidmutualaid.org/) (source code: https://github.com/Covid-Mutual-Aid/groups-map) ([map](https://covidmutualaid.cc/))
 * List: [Covid-19 Community Networks (Canada)](https://docs.google.com/document/d/1LsHkTBMS0YX_4F7OSAt55ppV0xICi50AXdF62vRw4W8/edit?fbclid=IwAR1vviyNThHuBYKfWe8Y2I1G0AOPJt-f8PzGUGDBZs65mNrqOIqvqU-9_Dg)
+* Map: [Covid Entraide (France)](https://covid-entraide.fr/trouve-ton-groupe-local/)
 
 ### Hyper-Local Pods
 
@@ -142,6 +143,16 @@ In addition to the data we're currently collecting, this map also has details on
 * Issue Focus (e.g. "TGNCIQ Justice, Immigration, Education, Health, Environment, Housing, Criminal Justice, Labor/Workplace")
 * Languages Supported
 * Leadership (e.g. Youth, Black/indigenous/people of color)
+
+## Map v0.1 Product Plan / Roadmap
+
+Although the current map is lacking in information compared to other solutions (listed in this page) for those countries with solutions, our map has more of a global focus, and is already useful / valuable for countries and regions that don't already have their own dedicated system for tracking their aid.
+
+So rather than halt promotion of the map until we're able to incorporate all these existing data-sets, we have decided to continue with our plan of promoting the map, but focusing on regions where there are no existing data-sets.
+
+Before we can do this, there are a number of issues we need to tackle that are listed in this epic: https://github.com/reach4help/reach4help/issues/413
+
+In addition to this, to help with visibility the most, it feels like the right thing to link to existing maps / good resources for countries that have it from our map, e.g. display a banner when people are looking at NY / America / UK / France (where existing solutions are, and link to them). (see: https://github.com/reach4help/reach4help/issues/415)
 
 ## [DRAFT] Map v0.2 Product Plan / Roadmap
 
