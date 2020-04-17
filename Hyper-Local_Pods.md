@@ -1,608 +1,604 @@
-#Hyper-Local Pods
+## Categorized by Country - State/Province/Town
 
-##Categorized by Country - State/Province/Town
+## A
 
-##A
+## Afghanistan
 
-##Afghanistan
+## Albania
 
-##Albania
+## Algeria
 
-##Algeria
+## Andorra
 
-##Andorra
+## Angola
 
-##Angola
+## Antigua and Barbuda
 
-##Antigua and Barbuda
+## Argentina
 
-##Argentina
+## Armenia
 
-##Armenia
+## Australia
 
-##Australia
+## Austria
 
-##Austria
+## Austrian Empire
 
-##Austrian Empire
+## Azerbaijan
 
-##Azerbaijan
+## B
 
-##B
+## Baden*
 
-##Baden*
+## The Bahamas
 
-##The Bahamas
+## Bahrain
 
-##Bahrain
+## Bangladesh
 
-##Bangladesh
+## Barbados
 
-##Barbados
+## Bavaria*
 
-##Bavaria*
+## Belarus
 
-##Belarus
+## Belgium
 
-##Belgium
+## Belize
 
-##Belize
+## Benin (Dahomey)
 
-##Benin (Dahomey)
+## Bolivia
 
-##Bolivia
+## Bosnia and Herzegovina
 
-##Bosnia and Herzegovina
+## Botswana
 
-##Botswana
+## Brazil
 
-##Brazil
+## Brunei
 
-##Brunei
+## Brunswick and Lüneburg
 
-##Brunswick and Lüneburg
+## Bulgaria
 
-##Bulgaria
+## Burkina Faso (Upper Volta)
 
-##Burkina Faso (Upper Volta)
+## Burma
 
-##Burma
+## Burundi
 
-##Burundi
+## C
 
-##C
+## Cabo Verde
 
-##Cabo Verde
+## Cambodia
 
-##Cambodia
+## Cameroon
 
-##Cameroon
+## Canada
 
-##Canada
+## The Cayman Islands
 
-##The Cayman Islands
+## Central African Republic
 
-##Central African Republic
+## Central American Federation*
 
-##Central American Federation*
+## Chad
 
-##Chad
+## Chile
 
-##Chile
+## China
 
-##China
+## Colombia
 
-##Colombia
+## Comoros
 
-##Comoros
+## The Congo Free State
 
-##The Congo Free State
+## Costa Rica
 
-##Costa Rica
+## Cote d’Ivoire (Ivory Coast)
 
-##Cote d’Ivoire (Ivory Coast)
+## Croatia
 
-##Croatia
+## Cuba
 
-##Cuba
+## Cyprus
 
-##Cyprus
+## Czechia
 
-##Czechia
+## Czechoslovakia
 
-##Czechoslovakia
+## D
 
-##D
+## Democratic Republic of the Congo
 
-##Democratic Republic of the Congo
+## Denmark
 
-##Denmark
+## Djibouti
 
-##Djibouti
+## Dominica
 
-##Dominica
+## Dominican Republic
 
-##Dominican Republic
+## The Duchy of Parma*
 
-##The Duchy of Parma*
+## E
 
-##E
+## East Germany (German Democratic Republic)
 
-##East Germany (German Democratic Republic)
+## Ecuador
 
-##Ecuador
+## Egypt
 
-##Egypt
+## El Salvador
 
-##El Salvador
+## Equatorial Guinea
 
-##Equatorial Guinea
+## Eritrea
 
-##Eritrea
+## Estonia
 
-##Estonia
+## Eswatini
 
-##Eswatini
+## Ethiopia
 
-##Ethiopia
+## F
 
-##F
+## Federal Government of Germany (1848-49)*
 
-##Federal Government of Germany (1848-49)*
+## Fiji
 
-##Fiji
+## Finland
 
-##Finland
+## France
 
-##France
+## G
 
-##G
+## Gabon
 
-##Gabon
+## The Gambia
 
-##The Gambia
+## Georgia
 
-##Georgia
+## Germany
 
-##Germany
+## Ghana
 
-##Ghana
+## The Grand Duchy of Tuscany*
 
-##The Grand Duchy of Tuscany*
+## Greece
 
-##Greece
+## Grenada
 
-##Grenada
+## Guatemala
 
-##Guatemala
+## Guinea
 
-##Guinea
+## Guinea-Bissau
 
-##Guinea-Bissau
+## Guyana
 
-##Guyana
+## H
 
-##H
+## Haiti
 
-##Haiti
+## Hanover*
 
-##Hanover*
+## Hanseatic Republics*
 
-##Hanseatic Republics*
+## Hawaii*
 
-##Hawaii*
+## Hesse*
 
-##Hesse*
+## Holy See
 
-##Holy See
+## Honduras
 
-##Honduras
+## Hungary
 
-##Hungary
+## I
 
-##I
 
+## Iceland
 
-##Iceland
+## India
 
-##India
+## Indonesia
 
-##Indonesia
+## Iran
 
-##Iran
+## Iraq
 
-##Iraq
+## Ireland
 
-##Ireland
+## Israel
 
-##Israel
+## Italy
 
-##Italy
+## J
 
-##J
+## Jamaica
 
-##Jamaica
+## Japan
 
-##Japan
+## Jordan
 
-##Jordan
+## K
 
-##K
+## Kazakhstan
 
-##Kazakhstan
+## Kenya
 
-##Kenya
+## Kingdom of Serbia/Yugoslavia*
 
-##Kingdom of Serbia/Yugoslavia*
+## Kiribati
 
-##Kiribati
+## Korea
 
-##Korea
+## Kosovo
 
-##Kosovo
 
+## Kuwait
 
-##Kuwait
+## Kyrgyzstan
 
-##Kyrgyzstan
+## L
 
-##L
+## Laos
 
-##Laos
+## Latvia
 
-##Latvia
+## Lebanon
 
-##Lebanon
+## Lesotho
 
-##Lesotho
+## Lew Chew (Loochoo)*
 
-##Lew Chew (Loochoo)*
+## Liberia
 
-##Liberia
+## Libya
 
-##Libya
 
+## Liechtenstein
 
-##Liechtenstein
+## Lithuania
 
-##Lithuania
+## Luxembourg
 
-##Luxembourg
+## M
 
-##M
+## Madagascar
 
-##Madagascar
+## Malawi
 
-##Malawi
+## Malaysia
 
-##Malaysia
+## Maldives
 
-##Maldives
+## Mali
 
-##Mali
+## Malta
 
-##Malta
+## Marshall Islands
 
-##Marshall Islands
+## Mauritania
 
-##Mauritania
+## Mauritius
 
-##Mauritius
+## Mecklenburg-Schwerin*
 
-##Mecklenburg-Schwerin*
+## Mecklenburg-Strelitz*
 
-##Mecklenburg-Strelitz*
+## Mexico
 
-##Mexico
+## Micronesia
 
-##Micronesia
+## Moldova
 
-##Moldova
+## Monaco
 
-##Monaco
+## Mongolia
 
-##Mongolia
+## Montenegro
 
-##Montenegro
+## Morocco
 
-##Morocco
+## Mozambique
 
-##Mozambique
+## N
 
-##N
+## Namibia
 
-##Namibia
+## Nassau*
 
-##Nassau*
+## Nauru
 
-##Nauru
+## Nepal
 
-##Nepal
+## The Netherlands
 
-##The Netherlands
+## New Zealand
 
-##New Zealand
+## Nicaragua
 
-##Nicaragua
+## Niger
 
-##Niger
+## Nigeria
 
-##Nigeria
+## North German Confederation*
 
-##North German Confederation*
+## North German Union*
 
-##North German Union*
+## North Macedonia
 
-##North Macedonia
+## Norway
 
-##Norway
+## O
 
-##O
+## Oldenburg*
 
-##Oldenburg*
+## Oman
 
-##Oman
+## Orange Free State*
 
-##Orange Free State*
+## P
 
-##P
+## Pakistan
 
-##Pakistan
+## Palau
 
-##Palau
+## Panama
 
-##Panama
+## Papal States*
 
-##Papal States*
+## Papua New Guinea
 
-##Papua New Guinea
+## Paraguay
 
-##Paraguay
+## Peru
 
-##Peru
+## Philippines
 
-##Philippines
+## Piedmont-Sardinia*
 
-##Piedmont-Sardinia*
+## Poland
 
-##Poland
+## Portugal
 
-##Portugal
+## Q
 
-##Q
+## Qatar
 
-##Qatar
+## R
 
-##R
+## Republic of Genoa*
 
-##Republic of Genoa*
+## Republic of Korea (South Korea)
 
-##Republic of Korea (South Korea)
+## Republic of the Congo
 
-##Republic of the Congo
+## Romania
 
-##Romania
+## Russia
 
-##Russia
+## Rwanda
 
-##Rwanda
+## S
 
-##S
+## Saint Kitts and Nevis
 
-##Saint Kitts and Nevis
+## Saint Lucia
 
-##Saint Lucia
+## Saint Vincent and the Grenadines
 
-##Saint Vincent and the Grenadines
+## Samoa
 
-##Samoa
+## San Marino
 
-##San Marino
+## Sao Tome and Principe
 
-##Sao Tome and Principe
+## Saudi Arabia
 
-##Saudi Arabia
+## Schaumburg-Lippe*
 
-##Schaumburg-Lippe*
+## Senegal
 
-##Senegal
+## Serbia
 
-##Serbia
+## Seychelles
 
-##Seychelles
+## Sierra Leone
 
-##Sierra Leone
+## Singapore
 
-##Singapore
+## Slovakia
 
-##Slovakia
+## Slovenia
 
-##Slovenia
+## The Solomon Islands
 
-##The Solomon Islands
+## Somalia
 
-##Somalia
+## South Africa
 
-##South Africa
+## South Sudan
 
-##South Sudan
+## Spain
 
-##Spain
+## Sri Lanka
 
-##Sri Lanka
+## Sudan
 
-##Sudan
+## Suriname
 
-##Suriname
+## Sweden
 
-##Sweden
+## Switzerland
 
-##Switzerland
+## Syria
 
-##Syria
+## T
 
-##T
+## Tajikistan
 
-##Tajikistan
+## Tanzania
 
-##Tanzania
+## Texas*
 
-##Texas*
+## Thailand
 
-##Thailand
+## Timor-Leste
 
-##Timor-Leste
+## Togo
 
-##Togo
+## Tonga
 
-##Tonga
+## Trinidad and Tobago
 
-##Trinidad and Tobago
+## Tunisia
 
-##Tunisia
+## Turkey
 
-##Turkey
+## Turkmenistan
 
-##Turkmenistan
+## Tuvalu
 
-##Tuvalu
+## Two Sicilies*
 
-##Two Sicilies*
+## U
 
-##U
+## Uganda
 
-##Uganda
+## Ukraine
 
-##Ukraine
+## Union of Soviet Socialist Republics*
 
-##Union of Soviet Socialist Republics*
+## The United Arab Emirates
 
-##The United Arab Emirates
+## The United Kingdom
 
-##The United Kingdom
+## The United States of America
 
-##The United States of America
+### Alabama
 
-###Alabama
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+### Alaska
 
+### Arizona
 
+### Arkansas
 
-###Alaska
+### California
 
-###Arizona
 
-###Arkansas
 
-###California
+### Colorado
 
-###Colorado
+### Connecticut
 
-###Connecticut
+### Delaware
 
-###Delaware
+### Florida
 
-###Florida
+### Georgia
 
-###Georgia
+### Hawaii
 
-###Hawaii
+### Idaho
 
-###Idaho
+### IllinoisIndiana
 
-###IllinoisIndiana
+### Iowa
 
-###Iowa
+### Kansas
 
-###Kansas
+### Kentucky
 
-###Kentucky
+### Louisiana
 
-###Louisiana
+### Maine
 
-###Maine
+### Maryland
 
-###Maryland
+### Massachusetts
 
-###Massachusetts
+### Michigan
 
-###Michigan
+### Minnesota
 
-###Minnesota
+### Mississippi
 
-###Mississippi
+### Missouri
 
-###Missouri
+### MontanaNebraska
 
-###MontanaNebraska
+### Nevada
 
-###Nevada
+### New Hampshire
 
-###New Hampshire
+### New Jersey
 
-###New Jersey
+### New Mexico
 
-###New Mexico
+### New York
 
-###New York
+### North Carolina
 
-###North Carolina
+### North Dakota
 
-###North Dakota
+### Ohio
 
-###Ohio
+### Oklahoma
 
-###Oklahoma
+### Oregon
 
-###Oregon
+### PennsylvaniaRhode Island
 
-###PennsylvaniaRhode Island
+### South Carolina
 
-###South Carolina
+### South Dakota
 
-###South Dakota
+### Tennessee
 
-###Tennessee
+### Texas
 
-###Texas
+### Utah
 
-###Utah
+### Vermont
 
-###Vermont
+### Virginia
 
-###Virginia
+### Washington
 
-###Washington
+### West Virginia
 
-###West Virginia
+### Wisconsin
 
-###Wisconsin
+### Wyoming
 
-###Wyoming
+## Uruguay
 
-##Uruguay
+## Uzbekistan
 
-##Uzbekistan
+## V
 
-##V
+## Vanuatu
 
-##Vanuatu
+## Venezuela
 
-##Venezuela
+## Vietnam
 
-##Vietnam
+## W
 
-##W
+## Württemberg*
 
-##Württemberg*
+## Y
 
-##Y
+## Yemen
 
-##Yemen
+## Z
 
-##Z
+## Zambia
 
-##Zambia
-
-##Zimbabwe
+## Zimbabwe
