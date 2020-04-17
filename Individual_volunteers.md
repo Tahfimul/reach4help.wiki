@@ -1,5 +1,3 @@
-## Individual Volunteers
-
 ## Categorized by Country - State/Province/Town
 
 ## A

@@ -1,5 +1,3 @@
-## Self-Organized Groups
-
 ## Categorized by Country - State/Province/Town
 
 ## A

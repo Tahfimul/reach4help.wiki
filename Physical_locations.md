@@ -1,5 +1,3 @@
-## Physical Locations
-
 ## Categorized by Country - State/Province/Town
 
 ## A
