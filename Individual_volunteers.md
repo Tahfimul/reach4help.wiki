@@ -2,89 +2,79 @@
 
 ## A
 
-## Afghanistan
+## Afghanistan 🇦🇫
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Albania
+## Albania 🇦🇱
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Algeria
+## Algeria 🇩🇿
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Andorra
+## Andorra 🇦🇩
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Angola
+## Angola 🇦🇴
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Antigua and Barbuda
+## Antigua and Barbuda 🇦🇬
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Argentina
+## Argentina 🇦🇷
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Armenia
+## Armenia 🇦🇲
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Australia
+## Australia 🇦🇺
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Austria
+## Austria 🇦🇹
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Austrian Empire
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Azerbaijan
+## Azerbaijan 🇦🇿
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## B
 
-## Baden*
+## The Bahamas 🇧🇸
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## The Bahamas
+## Bahrain 🇧🇭
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Bahrain
+## Bangladesh 🇧🇩
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Bangladesh
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Barbados
+## Barbados 🇧🇧
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -94,206 +84,186 @@
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Belarus
+## Belarus 🇧🇾
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Belgium
+## Belgium 🇧🇪
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Belize
+## Belize 🇧🇿
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Benin (Dahomey)
+## Benin (Dahomey) 🇧🇯
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Bolivia
+## Bolivia 🇧🇴
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Bosnia and Herzegovina
+## Bosnia and Herzegovina 🇧🇦
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Botswana
+## Botswana 🇧🇼
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Brazil
+## Brazil 🇧🇷
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Brunei
+## Brunei 🇧🇳
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Brunswick and Lüneburg
+## Bulgaria 🇧🇬
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Bulgaria
+## Burkina Faso (Upper Volta) 🇧🇫
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Burkina Faso (Upper Volta)
+## Burma (Myanmar) 🇲🇲
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Burma
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Burundi
+## Burundi 🇧🇮
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## C
 
-## Cabo Verde
+## Cape Verde 🇨🇻
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Cambodia
+## Cambodia 🇰🇭
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Cameroon
+## Cameroon 🇨🇲
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Canada
+## Canada 🇨🇦
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## The Cayman Islands
+## The Cayman Islands 🇰🇾
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Central African Republic
+## Central African Republic 🇨🇫
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Central American Federation*
+## Chad 🇹🇩
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Chad
+## Chile 🇨🇱
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Chile
+## China 🇨🇳
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## China
+## Colombia 🇨🇴
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Colombia
+## Comoros 🇰🇲
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Comoros
+## Costa Rica 🇨🇷
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## The Congo Free State
+## Cote d’Ivoire (Ivory Coast) 🇨🇮
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Costa Rica
+## Croatia 🇭🇷
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Cote d’Ivoire (Ivory Coast)
+## Cuba 🇨🇺
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Croatia
+## Cyprus 🇨🇾
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Cuba
+## Czechia  🇨🇿
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Cyprus
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Czechia
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## Czechoslovakia
+## Czechoslovakia 🇨🇿
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 ## D
 
-## Democratic Republic of the Congo
+## Democratic Republic of the Congo 🇨🇩
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Denmark
+## Denmark 🇩🇰
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Djibouti
+## Djibouti 🇩🇯
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Dominica
+## Dominica 🇩🇲
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Dominican Republic
-
-|Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-
-## The Duchy of Parma*
+## Dominican Republic 🇩🇴
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -305,17 +275,17 @@
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Ecuador
+## Ecuador 🇪🇨
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## Egypt
+## Egypt 🇪🇬
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-## El Salvador
+## El Salvador 🇸🇻
 
 |Group Name|Description|Services|Facebook|Instagram|Twitter|Homepage|Teampage|MissionPage|General Phone|General Email|Web Help Form|Request Help Email|Request Help Phone|Offer Help Form|Donate Funds|Donate Items|Volunteer Email|Contact Name|Location Description|Time|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
